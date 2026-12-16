@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Devyansh0004/Practice-Skills/tree/master/0035-search-insert-position) |
 | [0200-number-of-islands](https://github.com/Devyansh0004/Practice-Skills/tree/master/0200-number-of-islands) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Devyansh0004/Practice-Skills/tree/master/1030-matrix-cells-in-distance-order) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Devyansh0004/Practice-Skills/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/Devyansh0004/Practice-Skills/tree/master/1470-shuffle-the-array) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Devyansh0004/Practice-Skills/tree/master/1800-maximum-ascending-subarray-sum) |
 | [3457-eat-pizzas](https://github.com/Devyansh0004/Practice-Skills/tree/master/3457-eat-pizzas) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1030-matrix-cells-in-distance-order](https://github.com/Devyansh0004/Practice-Skills/tree/master/1030-matrix-cells-in-distance-order) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Devyansh0004/Practice-Skills/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3457-eat-pizzas](https://github.com/Devyansh0004/Practice-Skills/tree/master/3457-eat-pizzas) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/Devyansh0004/Practice-Skills/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Devyansh0004/Practice-Skills/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Devyansh0004/Practice-Skills/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1496-path-crossing](https://github.com/Devyansh0004/Practice-Skills/tree/master/1496-path-crossing) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Devyansh0004/Practice-Skills/tree/master/3483-unique-3-digit-even-numbers) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Devyansh0004/Practice-Skills/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -129,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Devyansh0004/Practice-Skills/tree/master/0278-first-bad-version) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Devyansh0004/Practice-Skills/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
