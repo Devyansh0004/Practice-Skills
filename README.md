@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Devyansh0004/Practice-Skills/tree/master/0035-search-insert-position) |
 | [0200-number-of-islands](https://github.com/Devyansh0004/Practice-Skills/tree/master/0200-number-of-islands) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Devyansh0004/Practice-Skills/tree/master/1030-matrix-cells-in-distance-order) |
+| [1470-shuffle-the-array](https://github.com/Devyansh0004/Practice-Skills/tree/master/1470-shuffle-the-array) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Devyansh0004/Practice-Skills/tree/master/1800-maximum-ascending-subarray-sum) |
 | [3457-eat-pizzas](https://github.com/Devyansh0004/Practice-Skills/tree/master/3457-eat-pizzas) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Devyansh0004/Practice-Skills/tree/master/3483-unique-3-digit-even-numbers) |
